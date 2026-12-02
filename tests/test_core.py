@@ -68,7 +68,7 @@ UI = {
     "MatchParen": ("gold", None, {"bold"}),
     "NonText": ("muted", None, set()),
     "EndOfBuffer": ("background", None, set()),
-    "Whitespace": ("overlay", None, set()),
+    "Whitespace": ("muted", None, set()),
     "Directory": ("blue", None, set()),
     "ErrorMsg": ("red", None, set()),
     "WarningMsg": ("yellow", None, set()),

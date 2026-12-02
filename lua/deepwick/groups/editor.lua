@@ -44,7 +44,7 @@ return function(c)
     MatchParen = { fg = c.gold, bold = true },
     NonText = { fg = c.muted },
     EndOfBuffer = { fg = c.background },
-    Whitespace = { fg = c.overlay },
+    Whitespace = { fg = c.muted },
     SpecialKey = { fg = c.muted },
     Conceal = { fg = c.muted },
     Directory = { fg = c.blue },
